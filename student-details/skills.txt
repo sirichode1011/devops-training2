@@ -1,0 +1,13 @@
+Technical Skills:
+1. Linux
+2. Git and GitHub
+3. Docker
+4. Jenkins
+5. Kubernetes
+6. AWS
+7. CI/CD
+
+Soft Skills:
+1. Communication
+2. Teamwork
+3. Problem Solving
